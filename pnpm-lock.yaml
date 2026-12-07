@@ -18,20 +18,20 @@ importers:
         version: 3.2.0(ckeditor5@49.0.0(supports-color@8.1.1))
     devDependencies:
       '@ckeditor/ckeditor5-dev-bump-year':
-        specifier: ^63.1.1
-        version: 63.1.1
+        specifier: ^65.1.1
+        version: 65.1.1
       '@ckeditor/ckeditor5-dev-changelog':
-        specifier: ^63.1.1
-        version: 63.1.1(@types/node@25.6.0)(supports-color@8.1.1)
+        specifier: ^65.1.1
+        version: 65.1.1(@types/node@25.6.0)(supports-color@8.1.1)
       '@ckeditor/ckeditor5-dev-ci':
-        specifier: ^63.1.1
-        version: 63.1.1
+        specifier: ^65.1.1
+        version: 65.1.1
       '@ckeditor/ckeditor5-dev-release-tools':
-        specifier: ^63.1.1
-        version: 63.1.1(@types/node@25.6.0)(supports-color@8.1.1)
+        specifier: ^65.1.1
+        version: 65.1.1(@types/node@25.6.0)(supports-color@8.1.1)
       '@ckeditor/ckeditor5-dev-utils':
-        specifier: ^63.1.1
-        version: 63.1.1(supports-color@8.1.1)
+        specifier: ^65.1.1
+        version: 65.1.1(supports-color@8.1.1)
       '@eslint-react/eslint-plugin':
         specifier: ^5.17.3
         version: 5.17.3(eslint@10.7.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
@@ -300,26 +300,26 @@ packages:
   '@ckeditor/ckeditor5-core@49.0.0':
     resolution: {integrity: sha512-0ijLYhCDoRgUufqEmwUfpKOaLbZ70KXaiS8zaAFh28uHDgqOgnz8r0ifu0hGcbYYjk2U5ii5oBdPoY3OKWczdg==}
 
-  '@ckeditor/ckeditor5-dev-bump-year@63.1.1':
-    resolution: {integrity: sha512-7aEDCOvg2lViwHUm1AoTsMHe1iZfcNKdr6P4UJM1Y7lVlo91nceRnUZPqWtn0UlcXejd3tj2d8sWHpgaOGESMA==}
+  '@ckeditor/ckeditor5-dev-bump-year@65.1.1':
+    resolution: {integrity: sha512-CHHbXaavbcORAmhaX99nnK/2zinA/0tgD2mrfJKzpEPdMc7XfHg6kccYeEqiLw4OPW0BFVfyFBoP1RrEZJCaeQ==}
     engines: {node: '>=26.10.0', npm: '>=5.7.1'}
 
-  '@ckeditor/ckeditor5-dev-changelog@63.1.1':
-    resolution: {integrity: sha512-esZ8+VW6S/bpN5JeIn7U5g+aeaZPM4BFSKUouKn0kgq5XEwTYZnzRAjc3qVPwizKi1mJ51QDrtXXNLae+M2qXw==}
-    engines: {node: '>=26.10.0', npm: '>=5.7.1'}
-    hasBin: true
-
-  '@ckeditor/ckeditor5-dev-ci@63.1.1':
-    resolution: {integrity: sha512-5HQxwAT7BLY4p2VF/owEoXa9nvF2NIAdAv77BsAJygAn8af3jyYFLZGspXZX5PJIsvh6OUAeLXBgLT56AIBN5w==}
+  '@ckeditor/ckeditor5-dev-changelog@65.1.1':
+    resolution: {integrity: sha512-uUFxdXOJ8wfPIXDTE7j73L8ixXUUif3dFdjy08kCgd7h+WjQOBDgnLGT0FQ9AWBhAZJhEVSiue1WHBBVAk5QKg==}
     engines: {node: '>=26.10.0', npm: '>=5.7.1'}
     hasBin: true
 
-  '@ckeditor/ckeditor5-dev-release-tools@63.1.1':
-    resolution: {integrity: sha512-Bn8Aw3scoMPQv+9c1hJqr5WecHC73iTCTkAjn0EN5ZEwq18BOEZ/wKQen2TTYDTKh2/JVbN7uasWIZ81YUG5ug==}
+  '@ckeditor/ckeditor5-dev-ci@65.1.1':
+    resolution: {integrity: sha512-fqijZqiz2rDIJrn6z83OPMpLZ+pZ1D3E9XKMxrFOJcQXXPYRbENxpDM5rsnszYV4yV4jsNu6y7ajFw+G6DrVmg==}
+    engines: {node: '>=26.10.0', npm: '>=5.7.1'}
+    hasBin: true
+
+  '@ckeditor/ckeditor5-dev-release-tools@65.1.1':
+    resolution: {integrity: sha512-kg54U7HDx0EUweFLwhzE4pn3J4YCz+vYSvCdV+3Zdhh/KsvOM0sbbH/84C3JGa/dlV8lTyQM3P7xnywH5dGIQA==}
     engines: {node: '>=26.10.0', npm: '>=5.7.1'}
 
-  '@ckeditor/ckeditor5-dev-utils@63.1.1':
-    resolution: {integrity: sha512-zsbUgHSGyp5UJomZjX56BFKNqx8xr5BrsX66AQtnWKfC/ujmz81spNy6easfIqg+UWqVThubXeyOd8kih472RA==}
+  '@ckeditor/ckeditor5-dev-utils@65.1.1':
+    resolution: {integrity: sha512-iuDY41FA+GlC9ppfTqkQSaUDacJA3Bt2YqBzUmX4K+n/zEzGrfa+ygmDjEYLj/xcElbTY20yCI+k23bKjcMNrw==}
     engines: {node: '>=26.10.0', npm: '>=5.7.1'}
 
   '@ckeditor/ckeditor5-document-outline@49.0.0':
@@ -3463,9 +3463,6 @@ packages:
     resolution: {integrity: sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==}
     engines: {node: '>=8'}
 
-  shell-escape@0.2.0:
-    resolution: {integrity: sha512-uRRBT2MfEOyxuECseCZd28jC1AJ8hmqqneWQ4VWUTgCAFvb3wKU1jLqj6egC4Exrr88ogg3dp+zroH4wJuaXzw==}
-
   shell-quote@1.12.0:
     resolution: {integrity: sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==}
     engines: {node: '>= 0.4'}
@@ -4300,14 +4297,14 @@ snapshots:
       '@ckeditor/ckeditor5-utils': 49.0.0
       es-toolkit: 1.52.0
 
-  '@ckeditor/ckeditor5-dev-bump-year@63.1.1':
+  '@ckeditor/ckeditor5-dev-bump-year@65.1.1':
     dependencies:
       glob: 14.0.7
 
-  '@ckeditor/ckeditor5-dev-changelog@63.1.1(@types/node@25.6.0)(supports-color@8.1.1)':
+  '@ckeditor/ckeditor5-dev-changelog@65.1.1(@types/node@25.6.0)(supports-color@8.1.1)':
     dependencies:
       '@11ty/gray-matter': 2.1.0
-      '@ckeditor/ckeditor5-dev-utils': 63.1.1(supports-color@8.1.1)
+      '@ckeditor/ckeditor5-dev-utils': 65.1.1(supports-color@8.1.1)
       '@types/semver': 7.8.0
       cac: 7.0.0
       date-fns: 4.1.0
@@ -4319,28 +4316,27 @@ snapshots:
       - '@types/node'
       - supports-color
 
-  '@ckeditor/ckeditor5-dev-ci@63.1.1':
+  '@ckeditor/ckeditor5-dev-ci@65.1.1':
     dependencies:
       '@octokit/rest': 22.0.1
       slack-notify: 2.0.7
       snyk: 1.1304.0
 
-  '@ckeditor/ckeditor5-dev-release-tools@63.1.1(@types/node@25.6.0)(supports-color@8.1.1)':
+  '@ckeditor/ckeditor5-dev-release-tools@65.1.1(@types/node@25.6.0)(supports-color@8.1.1)':
     dependencies:
-      '@ckeditor/ckeditor5-dev-utils': 63.1.1(supports-color@8.1.1)
+      '@ckeditor/ckeditor5-dev-utils': 65.1.1(supports-color@8.1.1)
       '@octokit/rest': 22.0.1
       cli-columns: 4.0.0
       glob: 14.0.7
       inquirer: 12.11.1(@types/node@25.6.0)
       semver: 7.7.4
-      shell-escape: 0.2.0
       simple-git: 4.1.0(supports-color@8.1.1)
       upath: 2.0.1
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
 
-  '@ckeditor/ckeditor5-dev-utils@63.1.1(supports-color@8.1.1)':
+  '@ckeditor/ckeditor5-dev-utils@65.1.1(supports-color@8.1.1)':
     dependencies:
       '@types/pacote': 11.1.8
       '@types/shelljs': 0.10.0
@@ -8552,8 +8548,6 @@ snapshots:
       shebang-regex: 3.0.0
 
   shebang-regex@3.0.0: {}
-
-  shell-escape@0.2.0: {}
 
   shell-quote@1.12.0: {}
 
