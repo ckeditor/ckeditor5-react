@@ -7,6 +7,8 @@ allowBuilds:
   snyk: true
 
 overrides:
+  # Remove the override and patch once CKEditor AI uses domutils 4.
+  'domutils@^3': '4.1.2'
   'es-toolkit@1.52.0': '^1.53.1'
   'glob@^13': '^14.0.3'
   'minimatch@^10': '^11.0.3'
@@ -14,6 +16,9 @@ overrides:
   'pacote@^21>tar@^7': '^8.2.1'
   'protobufjs@^7': '^7.6.6'
   'ws@^8': '^8.21.0'
+
+patchedDependencies:
+  'domutils@4.1.2': 'patches/domutils@4.1.2.patch'
 
 minimumReleaseAge: 4320 # 3 days
 minimumReleaseAgeExclude:
